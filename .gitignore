@@ -1,0 +1,13 @@
+# 出图产物
+out/
+_test_out/
+*.dxf
+*.pdf
+*.png
+!assets/examples/*.png
+
+# 中间页
+*_pages/
+__pycache__/
+*.pyc
+.DS_Store
